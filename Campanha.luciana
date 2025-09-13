@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campanha Luciana - Nossa Escola Merece Quem Vive Aqui!</title>
+  <!-- Tailwind CSS CDN para um design responsivo e moderno -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Cabeçalho Acolhedor -->
+  <header class="relative bg-gradient-to-br from-sky-400 to-emerald-500 text-white text-center py-20 px-4 overflow-hidden rounded-b-[4rem] shadow-xl">
+    <div class="relative z-10">
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight tracking-wide mb-2 drop-shadow-md">
+        Nossa Escola Merece Quem Vive Aqui!
+      </h1>
+      <p class="text-lg md:text-xl font-medium opacity-90">Campanha para a Direção Escolar - Luciana</p>
+    </div>
+    <!-- Padrão de fundo lúdico para a estética escolar -->
+    <div class="absolute inset-0 bg-repeat opacity-15" style="background-image: url('data:image/svg+xml,%3Csvg width=\'100\' height=\'100\' viewBox=\'0 0 100 100\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'none\' stroke=\'%23ffffff\' stroke-width=\'1\'%3E%3Cpath d=\'M50 0L0 50L50 100L100 50Z\' opacity=\'0.3\'/%3E%3Ccircle cx=\'50\' cy=\'50\' r=\'40\' opacity=\'0.2\'/%3E%3C/g%3E%3C/svg%3E');"></div>
+  </header>
+
+  <!-- Seção Quem é Luciana? -->
+  <main class="container mx-auto px-4 py-12">
+    <section class="bg-white rounded-3xl shadow-lg p-6 md:p-10 mb-12 transform -translate-y-12">
+      <div class="flex flex-col md:flex-row items-center md:items-start gap-8">
+        <img src="https://placehold.co/200x200/528BFF/FFFFFF?text=Luciana" alt="[Imagem de Luciana, candidata à diretora]" class="w-40 h-40 rounded-full border-4 border-lime-300 shadow-md">
+        <div>
+          <h2 class="text-3xl font-bold mb-4 text-emerald-700">Quem é Luciana?</h2>
+          <p class="text-lg leading-relaxed text-gray-700">
+            Luciana tem <strong>23 anos de dedicação</strong> à mesma escola, já recebeu o prêmio <strong>Professora Nota 10</strong> em Petrópolis e possui sólida formação: graduação em Pedagogia, Pós em Gestão Escolar e também Administração. Sua história de vida se entrelaça com a da escola, onde sua mãe já foi diretora, e sua paixão pela educação é a base de sua trajetória.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Por que escolher? -->
+    <section class="mb-12">
+      <h2 class="text-3xl font-bold text-center mb-8 text-emerald-700">Por que escolher Luciana?</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="bg-sky-100 rounded-3xl shadow-md p-6 text-center transform transition-transform duration-300 hover:scale-105">
+          <span class="text-4xl mb-4 block">📚</span>
+          <h3 class="text-xl font-semibold mb-2 text-sky-600">Experiência Comprovada</h3>
+          <p class="text-gray-600">Mais de duas décadas dedicadas ao ensino e à mesma comunidade escolar.</p>
+        </div>
+        <div class="bg-amber-100 rounded-3xl shadow-md p-6 text-center transform transition-transform duration-300 hover:scale-105">
+          <span class="text-4xl mb-4 block">🏆</span>
+          <h3 class="text-xl font-semibold mb-2 text-amber-600">Reconhecimento Municipal</h3>
+          <p class="text-gray-600">Premiada como Professora Nota 10, um selo de excelência e dedicação.</p>
+        </div>
+        <div class="bg-lime-100 rounded-3xl shadow-md p-6 text-center transform transition-transform duration-300 hover:scale-105">
+          <span class="text-4xl mb-4 block">🎓</span>
+          <h3 class="text-xl font-semibold mb-2 text-lime-600">Formação Completa</h3>
+          <p class="text-gray-600">Pedagogia, Gestão Escolar e Administração, com foco em resultados e pessoas.</p>
+        </div>
+        <div class="bg-white rounded-3xl shadow-md p-6 text-center transform transition-transform duration-300 hover:scale-105">
+          <span class="text-4xl mb-4 block">⏰</span>
+          <h3 class="text-xl font-semibold mb-2 text-blue-600">Presença Integral</h3>
+          <p class="text-gray-600">Dedicando 40 horas semanais integralmente à nossa escola.</p>
+        </div>
+        <div class="bg-white rounded-3xl shadow-md p-6 text-center transform transition-transform duration-300 hover:scale-105">
+          <span class="text-4xl mb-4 block">❤️</span>
+          <h3 class="text-xl font-semibold mb-2 text-blue-600">Compromisso de Vida</h3>
+          <p class="text-gray-600">Conhece cada aluno e família, vivendo a realidade e os desafios da escola.</p>
+        </div>
+        <div class="bg-white rounded-3xl shadow-md p-6 text-center transform transition-transform duration-300 hover:scale-105">
+          <span class="text-4xl mb-4 block">📝</span>
+          <h3 class="text-xl font-semibold mb-2 text-blue-600">Plano de Gestão</h3>
+          <p class="text-gray-600">
+            Acesse o <a href="https://example.com/plano-gestao-luciana.pdf" target="_blank" class="text-blue-500 hover:underline">Plano de Gestão</a> completo para ver as propostas.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Vídeo -->
+    <section class="mb-12">
+      <h2 class="text-3xl font-bold text-center mb-8 text-emerald-700">Assista ao Vídeo da Campanha</h2>
+      <div class="flex justify-center">
+        <div class="bg-white rounded-3xl shadow-lg p-4 md:p-6 w-full max-w-2xl">
+          <!-- Vídeo fictício. Substitua o "VIDEO_ID_FICTICIO" pelo ID real do seu vídeo no YouTube. -->
+          <iframe 
+            class="w-full h-72 sm:h-96 rounded-2xl"
+            src="https://www.youtube.com/embed/g2qJ58Kz3b4?rel=0&amp;controls=1&amp;showinfo=0" 
+            title="Vídeo de Campanha - Luciana"
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Galeria de Fotos -->
+    <section class="mb-12">
+      <h2 class="text-3xl font-bold text-center mb-8 text-emerald-700">Galeria de Momentos Especiais</h2>
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+        <!-- Fotos fictícias com cores mais lúdicas e temas mais acolhedores -->
+        <div class="rounded-2xl overflow-hidden shadow-lg transform transition-transform duration-300 hover:scale-105">
+          <img src="https://placehold.co/400x300/8B9EFF/FFFFFF?text=Rodas+de+leitura" alt="[Imagem de Luciana em uma roda de leitura com as crianças]" class="w-full h-auto">
+        </div>
+        <div class="rounded-2xl overflow-hidden shadow-lg transform transition-transform duration-300 hover:scale-105">
+          <img src="https://placehold.co/400x300/9BB3FF/FFFFFF?text=Festa+da+família" alt="[Imagem de Luciana interagindo com famílias durante uma festa escolar]" class="w-full h-auto">
+        </div>
+        <div class="rounded-2xl overflow-hidden shadow-lg transform transition-transform duration-300 hover:scale-105">
+          <img src="https://placehold.co/400x300/ADD8E6/FFFFFF?text=Brincando+no+pátio" alt="[Imagem de Luciana brincando com crianças no pátio da escola]" class="w-full h-auto">
+        </div>
+        <div class="rounded-2xl overflow-hidden shadow-lg transform transition-transform duration-300 hover:scale-105">
+          <img src="https://placehold.co/400x300/7798FE/FFFFFF?text=Aulas+de+arte" alt="[Imagem de Luciana observando uma aula de arte]" class="w-full h-auto">
+        </div>
+        <div class="rounded-2xl overflow-hidden shadow-lg transform transition-transform duration-300 hover:scale-105">
+          <img src="https://placehold.co/400x300/C4E1FF/FFFFFF?text=Momento+de+ciências" alt="[Imagem de Luciana com alunos em um laboratório de ciências]" class="w-full h-auto">
+        </div>
+        <div class="rounded-2xl overflow-hidden shadow-lg transform transition-transform duration-300 hover:scale-105">
+          <img src="https://placehold.co/400x300/528BFF/FFFFFF?text=Horta+comunitária" alt="[Imagem de Luciana em uma horta comunitária com os alunos]" class="w-full h-auto">
+        </div>
+        <div class="rounded-2xl overflow-hidden shadow-lg transform transition-transform duration-300 hover:scale-105">
+          <img src="https://placehold.co/400x300/81B2FE/FFFFFF?text=Na+biblioteca" alt="[Imagem de Luciana lendo para um grupo de alunos na biblioteca]" class="w-full h-auto">
+        </div>
+        <div class="rounded-2xl overflow-hidden shadow-lg transform transition-transform duration-300 hover:scale-105">
+          <img src="https://placehold.co/400x300/98C1FE/FFFFFF?text=Conselho+de+pais" alt="[Imagem de Luciana em uma reunião de conselho com pais e professores]" class="w-full h-auto">
+        </div>
+        <div class="rounded-2xl overflow-hidden shadow-lg transform transition-transform duration-300 hover:scale-105">
+          <img src="https://placehold.co/400x300/B2D8FF/FFFFFF?text=Em+sala+de+aula" alt="[Imagem de Luciana em sala de aula com os alunos]" class="w-full h-auto">
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Mensagem da Luciana -->
+    <section class="bg-white rounded-3xl shadow-lg p-6 md:p-10 mb-12 border-l-4 border-emerald-500">
+      <h2 class="text-3xl font-bold mb-4 text-emerald-700">Mensagem da Luciana</h2>
+      <p class="text-lg italic leading-relaxed text-gray-600">
+        “Minha vida está ligada a esta escola. Quero ser diretora para estar ainda mais presente, cuidando de perto de cada aluno, professor e família. Acredito que, juntos, podemos construir um futuro ainda melhor. Porque <strong>nossa escola merece quem vive aqui!</strong>”
+      </p>
+    </section>
+
+    <!-- Seção Fale Conosco -->
+    <section class="bg-white rounded-3xl shadow-lg p-6 md:p-10 mb-12">
+      <h2 class="text-3xl font-bold text-center mb-8 text-emerald-700">Fale Conosco</h2>
+      <!-- O formulário abaixo é apenas um mock-up visual e não processa dados. -->
+      <form class="space-y-6">
+        <div>
+          <label for="name" class="block text-sm font-medium text-gray-700">Nome Completo</label>
+          <input type="text" id="name" name="name" placeholder="Digite seu nome" required class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-emerald-500 focus:ring-emerald-500 p-3">
+        </div>
+        <div>
+          <label for="email" class="block text-sm font-medium text-gray-700">Endereço de E-mail</label>
+          <input type="email" id="email" name="email" placeholder="nome@exemplo.com" required class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-emerald-500 focus:ring-emerald-500 p-3">
+        </div>
+        <div>
+          <label for="phone" class="block text-sm font-medium text-gray-700">Telefone (opcional)</label>
+          <input type="tel" id="phone" name="phone" placeholder="(XX) XXXXX-XXXX" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-emerald-500 focus:ring-emerald-500 p-3">
+        </div>
+        <div>
+          <label for="message" class="block text-sm font-medium text-gray-700">Sua Mensagem</label>
+          <textarea id="message" name="message" rows="4" placeholder="Deixe sua pergunta ou sugestão" required class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-emerald-500 focus:ring-emerald-500 p-3"></textarea>
+        </div>
+        <div class="text-center">
+          <button type="submit" class="bg-emerald-600 text-white font-semibold py-3 px-8 rounded-full shadow-lg transition-transform duration-300 hover:scale-105 hover:bg-emerald-700">
+            Enviar Mensagem
+          </button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="bg-emerald-800 text-white text-center py-8 rounded-t-3xl shadow-lg">
+    <p class="text-base mb-4">&copy; 2025 Campanha Luciana - Direção Escolar. Todos os direitos reservados.</p>
+    <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+      <!-- Links fictícios -->
+      <a href="https://wa.me/5521999999999" target="_blank" class="bg-green-500 text-white font-semibold py-3 px-6 rounded-full shadow-lg transition-transform duration-300 hover:scale-105">
+        📲 Fale com Luciana no WhatsApp
+      </a>
+      <a href="mailto:contato.luciana@escola.com.br" class="bg-violet-600 text-white font-semibold py-3 px-6 rounded-full shadow-lg transition-transform duration-300 hover:scale-105">
+        ✉️ Envie um e-mail
+      </a>
+    </div>
+  </footer>
+
+</body>
+</html>
+
